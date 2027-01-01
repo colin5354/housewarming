@@ -138,7 +138,7 @@ header p{margin:12px auto 0;max-width:31em}
 main{position:relative;max-width:920px;margin:auto;padding:8px 20px 0}
 .when{text-align:center;padding-bottom:30px}
 .when .big{font-size:clamp(32px,7.400vw,48px)}.when p+p{font-size:19px;margin-top:6px}.when .row{justify-content:center}
-.when .due{font-size:17px;margin-top:16px}.due{font-weight:700;color:var(--rose);text-wrap:balance}.mat>.due{margin-bottom:12px}
+.when .due{font-size:17px;margin-top:16px}.due{text-wrap:balance}.due b{color:var(--rose)}.when .due{max-width:30em;margin-inline:auto}.mat>.due{margin-bottom:12px}
 .div{display:flex;align-items:center;gap:14px;margin:0 0 30px}.div::before,.div::after{content:"";flex:1;height:3px;border-radius:2px;background:var(--blush)}.div svg{width:34px;height:34px;flex:none}
 .grid{display:grid;gap:38px;padding-bottom:38px}
 @media(min-width:680px){.grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px 52px}}
@@ -160,7 +160,7 @@ dd.w a{display:flex;align-items:center;min-height:44px;color:var(--leaf);font-we
     <p>From 5:00 pm, at our new place<span class="z" lang="zh-Hans">下午5点开始，就在我们的新家</span></p>
     <div class="row"><a class="btn hot" href="#rsvp"><span>RSVP <span lang="zh-Hans">回复出席</span></span></a>
     <a class="btn" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Housewarming%20in%20Miri%20%E7%BE%8E%E9%87%8C%E6%96%B0%E5%B1%85%E5%85%A5%E4%BC%99&amp;dates=20270208T170000/20270208T210000&amp;ctz=Asia/Kuching&amp;location=Lot%2013121%2C%20Lorong%20Desa%20Senadin%202C-1%2C%2098000%20Miri%2C%20Sarawak&amp;details=5%3A00%20pm%20lion%20dance%20and%20firecrackers%2C%206%3A15%20pm%20buffet."><span>Add to Google Calendar <span lang="zh-Hans">加入日历</span></span></a></div>
-    <p class="due">Kindly let us know by <span class="nw">15 January 2027.</span> Thank you!<span class="z" lang="zh-Hans">敬请于<span class="nw">2027年1月15日</span>或之前回复，<span class="nw">谢谢！</span></span></p>
+    <p class="due">It would be our pleasure to have you with us. If convenient, we would truly appreciate hearing from you by <b class="nw">15 January 2027.</b><span class="z" lang="zh-Hans"><span class="nw">诚盼您的光临。</span><span class="nw">若您方便，</span><span class="nw">恳请于<b>2027年1月15日</b>或之前赐复，</span><span class="nw">我们将不胜感激。</span></span></p>
   </section>
   <div class="div" aria-hidden="true"><svg viewBox="-22 -22 44 44" fill="#e79aa3"><use href="#fl"/></svg></div>
 <style>
@@ -397,7 +397,7 @@ form.no .yes{display:none}form.no .f:has(#guest){grid-column:1/-1}
 </style>
   <section class="rsvp" id="rsvp"><div class="mat">
     <h2>Are you coming?<span class="z" lang="zh-Hans">您会来吗？</span></h2>
-    <p class="due">We would be grateful if you could kindly reply by <span class="nw">15 January 2027,</span> so that we can prepare enough food for everyone. Thank you!<span class="z" lang="zh-Hans">敬请您于<span class="nw">2027年1月15日</span><span class="nw">或之前回复，</span><span class="nw">以便我们为大家准备足够的餐点。</span><span class="nw">谢谢您！</span></span></p>
+    <p class="due">Hearing from you by <b class="nw">15 January 2027</b> would help us prepare a warm welcome and plenty of food for everyone. Thank you so much!<span class="z" lang="zh-Hans"><span class="nw">若能在<b>2027年1月15日</b>或之前</span><span class="nw">收到您的回复，</span><span class="nw">我们就能为大家准备得更周到。</span><span class="nw">衷心感谢！</span></span></p>
     <p>Tick your answer and tap send. WhatsApp opens with the message already written.<span class="z" lang="zh-Hans">请勾选答复，再按发送。WhatsApp 会自动打开，信息已经帮您写好。</span></p>
     <form id="form" novalidate>
       <fieldset><legend>Your answer <span lang="zh-Hans">您的答复</span></legend>
