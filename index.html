@@ -150,9 +150,9 @@ li.main time{background:var(--rose);color:#fff}
 li b{display:block;font:700 19px/1.25 Grandstander,Nunito,system-ui,sans-serif}li span{color:var(--soft);font-size:16px;line-height:1.4}li div>span{display:block}li b [lang]{white-space:nowrap;color:inherit;font-size:18px;font-weight:700}
 address{font-style:normal;margin:14px 0 4px}.pin{color:var(--soft);font-size:15px}
 .talk{margin-top:34px}
-dl{margin:16px 0 0}dl div{display:flex;align-items:center;gap:10px;min-height:60px;border-top:2px solid var(--blush)}
-dt{width:64px;flex:none;font:700 19px/1.2 Grandstander,Nunito,system-ui,sans-serif}dd{margin:0}dd.n{flex:1;font-weight:700;white-space:nowrap}dd.n a{text-decoration:none}
-dd.w a{display:flex;align-items:center;min-height:44px;color:var(--leaf);font-weight:700;font-size:16px}
+dl{margin:16px 0 0}dl div{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;column-gap:12px;padding:10px 0;border-top:2px solid var(--blush)}
+dt{font:700 19px/1.2 Grandstander,Nunito,system-ui,sans-serif}dd{margin:0}dd.n{font-weight:700;white-space:nowrap}dd.n a{text-decoration:none}
+dd.w{grid-area:1/2/3}dd.w a{display:flex;align-items:center;min-height:44px;color:var(--leaf);font-weight:700;font-size:16px}
 </style>
 <main>
   <section class="when">
@@ -366,8 +366,9 @@ dd.w a{display:flex;align-items:center;min-height:44px;color:var(--leaf);font-we
       <section class="talk">
         <h2>Lost, or have a question?<span class="z" lang="zh-Hans">找不到路，或有疑问？</span></h2>
         <dl>
-          <div><dt>Colin</dt><dd class="n"><a href="tel:+6582847677">+65 8284 7677</a></dd><dd class="w"><a target="_blank" rel="noopener" href="https://wa.me/6582847677" aria-label="WhatsApp Colin">WhatsApp</a></dd></div>
-          <div><dt>Jane</dt><dd class="n"><a href="tel:+6598948666">+65 9894 8666</a></dd><dd class="w"><a target="_blank" rel="noopener" href="https://wa.me/6598948666" aria-label="WhatsApp Jane">WhatsApp</a></dd></div>
+          <div><dt>Colin <span lang="zh-Hans">(小仔)</span></dt><dd class="n"><a href="tel:+6582847677">+65 8284 7677</a></dd><dd class="w"><a target="_blank" rel="noopener" href="https://wa.me/6582847677" aria-label="WhatsApp Colin">WhatsApp</a></dd></div>
+          <div><dt>Jane <span lang="zh-Hans">(阿珍)</span></dt><dd class="n"><a href="tel:+6598948666">+65 9894 8666</a></dd><dd class="w"><a target="_blank" rel="noopener" href="https://wa.me/6598948666" aria-label="WhatsApp Jane">WhatsApp</a></dd></div>
+          <div><dt>Huat <span lang="zh-Hans">(阿发)</span></dt><dd class="n"><a href="tel:+60168994401">+60 16 899 4401</a></dd><dd class="w"><a target="_blank" rel="noopener" href="https://wa.me/60168994401" aria-label="WhatsApp Huat">WhatsApp</a></dd></div>
         </dl>
       </section>
     </div>
