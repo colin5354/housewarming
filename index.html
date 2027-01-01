@@ -143,13 +143,16 @@ main{position:relative;max-width:920px;margin:auto;padding:8px 20px 0}
 .when .due{font-size:17px;margin-top:16px}.due{text-wrap:balance}.due b{color:var(--rose)}.when .due{max-width:30em;margin-inline:auto}.mat>.due{margin-bottom:12px}
 .div{display:flex;align-items:center;gap:14px;margin:0 0 30px}.div::before,.div::after{content:"";flex:1;height:3px;border-radius:2px;background:var(--blush)}.div svg{width:34px;height:34px;flex:none}
 .grid{display:grid;gap:38px;padding-bottom:38px}
-@media(min-width:680px){.grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px 52px}}
+@media(min-width:760px){.grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px 52px}}
 ol{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:12px}
 li{display:grid;grid-template-columns:104px minmax(0,1fr);gap:14px;align-items:center}
 time{display:grid;place-items:center;height:58px;width:94px;background:var(--blush);border-radius:46% 54% 50% 50%/56% 50% 50% 44%;font:600 17px/1 Grandstander,Nunito,system-ui,sans-serif}
 li:nth-child(even) time{margin-left:10px;border-radius:54% 46% 48% 52%/48% 58% 42% 52%}
 li.main time{background:var(--rose);color:#fff}
 li b{display:block;font:700 19px/1.25 Grandstander,Nunito,system-ui,sans-serif}li span{color:var(--soft);font-size:16px;line-height:1.4}li div>span{display:block}li b [lang]{white-space:nowrap;color:inherit;font-size:18px;font-weight:700}
+li div{container-type:inline-size}
+li:not(.main) b{white-space:nowrap;font-size:clamp(10px,5.15cqi,17px)}li:not(.main) b [lang]{font-size:1em}li:not(.main) b .ms[lang]{display:inline;margin:0;font-size:1em;white-space:nowrap}li:not(.main) b [lang|=zh]{margin-inline:.25em}
+li{grid-template-columns:76px minmax(0,1fr);gap:8px}time{width:70px;height:48px;font-size:15px}li:nth-child(even) time{margin-left:5px}
 address{font-style:normal;margin:14px 0 4px}.pin{color:var(--soft);font-size:15px}
 .talk{margin-top:34px}
 dl{margin:16px 0 0}dl div{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;column-gap:12px;padding:10px 0;border-top:2px solid var(--blush)}
